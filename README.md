@@ -38,9 +38,21 @@ Train rows are phrase fragments (median about 11 words). Test rows are full sent
 
 **Statistics.** All of these are computed per layer.
 * `acc_mean`: test accuracy averaged over the 5 draws.
-* 95% CI: a two-level percentile bootstrap (2000 resamples) that resamples both the
-  training draws and the test sentences. The same resample indices are used at every
-  layer, so differences between layers are paired.
+* 95% CI: a two-level percentile bootstrap with 2000 replicates. The sweep records
+  `correct[l, d, i]`, which says whether the probe trained on draw d at layer l
+  classifies test sentence i correctly. Each replicate b resamples two things, each with
+  replacement and independently of the other:
+  * 5 of the 5 training draws, for example {0, 0, 2, 3, 3}. A repeated index counts that
+    draw's already-fitted probe twice. The draws stay disjoint and no probe is refit.
+  * 872 of the 872 test sentences.
+
+  boot_acc[b, l] is the mean of `correct[l, d, i]` over the resampled draws and
+  sentences. The CI is the 2.5th to 97.5th percentile of boot_acc[:, l].
+
+  Each replicate is drawn once and applied to all 29 layers. Draw d means the same 1000
+  phrases at every layer, and every layer's activations for a sentence come from that
+  sentence's single forward pass. Differences between layers are therefore paired:
+  test-sentence difficulty is shared across layers and cancels in acc[l] − acc[L].
 * `diff_final`: acc[l] − acc[L], the pre-specified comparison against the final layer,
   with its paired CI and a two-sided bootstrap p-value.
 * *Null*: the same probe trained on a draw with its labels permuted (balance preserved),
