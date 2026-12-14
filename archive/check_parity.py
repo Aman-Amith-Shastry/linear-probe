@@ -1,4 +1,7 @@
 """
+ARCHIVED: one-off check run when extraction moved from HF forward hooks to TransformerLens.
+Outputs are in archive/results/parity/. A rerun writes to results/.
+
 Parity of TransformerLens (TransformerBridge) activations against the cached HF-hook
 activations, on the 872 SST-2 validation sentences.
 
@@ -29,8 +32,8 @@ results/sst2-val_parity_tl-vs-hf_<model>.npz (per-layer per-draw arrays). The
 TransformerBridge activations are not saved: they are what extract.py --split val writes.
 
 Usage:
-    python experiments/check_parity.py
-    python experiments/check_parity.py --model meta-llama/Llama-3.2-3B-Instruct --C 0.01
+    python archive/check_parity.py
+    python archive/check_parity.py --model meta-llama/Llama-3.2-3B-Instruct --C 0.01
 """
 import argparse
 import os
