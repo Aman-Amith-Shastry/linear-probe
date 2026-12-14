@@ -1,0 +1,19 @@
+{
+  "model": "meta-llama/Llama-3.2-3B-Instruct",
+  "tag": "Llama-3B",
+  "split": "val",
+  "device": "mps",
+  "n": 872,
+  "batch_size": 16,
+  "total_s": 67.21554879199539,
+  "steady_s_per_example": 0.07245392664273548,
+  "est_s_per_1000": 72.45392664273548,
+  "tokens_mean": 23.698394495412845,
+  "tokens_max": 59,
+  "acts_shape": [
+    872,
+    29,
+    3072
+  ],
+  "acts_MB": 155.369472
+}

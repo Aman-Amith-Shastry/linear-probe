@@ -1,0 +1,35 @@
+layer  0 (0.00)  acc 0.501 (draws 0.494-0.509)  null 0.499
+layer  1 (0.04)  acc 0.665 (draws 0.636-0.690)  null 0.499
+layer  2 (0.07)  acc 0.699 (draws 0.683-0.722)  null 0.493
+layer  3 (0.11)  acc 0.717 (draws 0.685-0.740)  null 0.498
+layer  4 (0.14)  acc 0.813 (draws 0.795-0.828)  null 0.492
+layer  5 (0.18)  acc 0.839 (draws 0.833-0.850)  null 0.488
+layer  6 (0.21)  acc 0.856 (draws 0.842-0.868)  null 0.479
+layer  7 (0.25)  acc 0.878 (draws 0.874-0.884)  null 0.502
+layer  8 (0.29)  acc 0.901 (draws 0.889-0.907)  null 0.523
+layer  9 (0.32)  acc 0.908 (draws 0.904-0.916)  null 0.502
+layer 10 (0.36)  acc 0.912 (draws 0.906-0.917)  null 0.506
+layer 11 (0.39)  acc 0.913 (draws 0.907-0.917)  null 0.502
+layer 12 (0.43)  acc 0.920 (draws 0.908-0.928)  null 0.478
+layer 13 (0.46)  acc 0.918 (draws 0.912-0.927)  null 0.501
+layer 14 (0.50)  acc 0.919 (draws 0.914-0.929)  null 0.502
+layer 15 (0.54)  acc 0.917 (draws 0.909-0.928)  null 0.498
+layer 16 (0.57)  acc 0.921 (draws 0.914-0.933)  null 0.490
+layer 17 (0.61)  acc 0.919 (draws 0.907-0.929)  null 0.492
+layer 18 (0.64)  acc 0.915 (draws 0.908-0.925)  null 0.500
+layer 19 (0.68)  acc 0.912 (draws 0.908-0.915)  null 0.508
+layer 20 (0.71)  acc 0.913 (draws 0.908-0.919)  null 0.489
+layer 21 (0.75)  acc 0.911 (draws 0.908-0.916)  null 0.506
+layer 22 (0.79)  acc 0.910 (draws 0.907-0.916)  null 0.488
+layer 23 (0.82)  acc 0.909 (draws 0.903-0.912)  null 0.493
+layer 24 (0.86)  acc 0.906 (draws 0.897-0.916)  null 0.504
+layer 25 (0.89)  acc 0.905 (draws 0.899-0.915)  null 0.488
+layer 26 (0.93)  acc 0.904 (draws 0.894-0.919)  null 0.510
+layer 27 (0.96)  acc 0.905 (draws 0.896-0.914)  null 0.523
+layer 28 (1.00)  acc 0.906 (draws 0.903-0.916)  null 0.518
+
+majority baseline 0.509; null mean over layers 0.499, max 0.615
+final layer 28: 0.906 [0.889, 0.922]
+peak layer 16 (0.57): 0.921 [0.904, 0.938]  diff vs final +0.015 [+0.004, +0.026] p=0.016  (peak chosen on test set)
+bootstrap argmax frequency: L12:0.34, L16:0.30, L14:0.14, L17:0.12, L13:0.04
+layers whose diff vs final excludes 0: [0, 1, 2, 3, 4, 5, 6, 7, 14, 16, 17]  -> /Users/amanshastry/Desktop/Python/linear_probe/results/sst2_probe_linear_Llama-3B.json

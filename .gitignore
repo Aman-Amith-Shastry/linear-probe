@@ -1,0 +1,10 @@
+# Large local artifacts: cached activations are (N, L+1, d) fp16, ~170 MB per
+# 1000 examples for a 3B model, above GitHub's 100MB file limit
+activations/
+
+.claude/
+.venv/
+env/
+__pycache__/
+.idea/
+.DS_Store

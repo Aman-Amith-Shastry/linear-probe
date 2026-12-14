@@ -1,0 +1,16 @@
+[project]
+name = "linear-probe"
+version = "0.1.0"
+description = "Linear probes on residual-stream activations of small LLMs"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "torch==2.11.*",
+    "transformers==5.23.*",
+    "transformer-lens==4.5.*",
+    "accelerate>=0.34",
+    "datasets>=3.0",
+    "scikit-learn>=1.5",
+    "numpy>=1.26",
+    "matplotlib>=3.8",
+]

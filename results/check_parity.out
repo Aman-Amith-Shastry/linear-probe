@@ -1,0 +1,34 @@
+Loading weights:   0%|          | 0/254 [00:00<?, ?it/s]Loading weights:   0%|          | 1/254 [00:03<14:39,  3.48s/it]Loading weights:  39%|███▊      | 98/254 [00:03<00:04, 38.16it/s]Loading weights:  57%|█████▋    | 144/254 [00:05<00:03, 31.80it/s]Loading weights:  67%|██████▋   | 170/254 [00:06<00:02, 29.42it/s]Loading weights:  74%|███████▎  | 187/254 [00:07<00:02, 28.96it/s]Loading weights:  78%|███████▊  | 199/254 [00:07<00:01, 29.76it/s]Loading weights:  82%|████████▏ | 208/254 [00:07<00:01, 29.42it/s]Loading weights:  85%|████████▍ | 215/254 [00:08<00:01, 28.33it/s]Loading weights:  87%|████████▋ | 221/254 [00:08<00:01, 25.37it/s]Loading weights:  90%|████████▉ | 228/254 [00:08<00:01, 24.33it/s]Loading weights:  93%|█████████▎| 237/254 [00:09<00:00, 24.38it/s]Loading weights:  97%|█████████▋| 246/254 [00:09<00:00, 25.09it/s]Loading weights: 100%|██████████| 254/254 [00:09<00:00, 26.59it/s]
+layer  0  max|d| 0.00e+00  rel 0.00e+00  min cos 1.000000  agree 1.0000
+layer  1  max|d| 4.88e-04  rel 6.41e-04  min cos 0.999999  agree 0.9995
+layer  2  max|d| 1.10e-03  rel 8.62e-04  min cos 0.999998  agree 0.9995
+layer  3  max|d| 1.95e-03  rel 1.03e-03  min cos 0.999998  agree 0.9995
+layer  4  max|d| 2.44e-03  rel 1.27e-03  min cos 0.999998  agree 0.9995
+layer  5  max|d| 2.93e-03  rel 1.36e-03  min cos 0.999998  agree 0.9998
+layer  6  max|d| 3.91e-03  rel 1.40e-03  min cos 0.999998  agree 0.9993
+layer  7  max|d| 4.88e-03  rel 1.53e-03  min cos 0.999998  agree 1.0000
+layer  8  max|d| 5.86e-03  rel 1.52e-03  min cos 0.999997  agree 1.0000
+layer  9  max|d| 5.86e-03  rel 1.56e-03  min cos 0.999996  agree 0.9998
+layer 10  max|d| 5.86e-03  rel 1.57e-03  min cos 0.999996  agree 1.0000
+layer 11  max|d| 5.86e-03  rel 1.67e-03  min cos 0.999993  agree 0.9995
+layer 12  max|d| 7.81e-03  rel 1.56e-03  min cos 0.999992  agree 0.9995
+layer 13  max|d| 9.77e-03  rel 1.62e-03  min cos 0.999992  agree 1.0000
+layer 14  max|d| 7.81e-03  rel 1.57e-03  min cos 0.999993  agree 1.0000
+layer 15  max|d| 1.17e-02  rel 1.48e-03  min cos 0.999994  agree 0.9998
+layer 16  max|d| 1.17e-02  rel 1.48e-03  min cos 0.999995  agree 0.9998
+layer 17  max|d| 1.37e-02  rel 1.48e-03  min cos 0.999995  agree 1.0000
+layer 18  max|d| 1.37e-02  rel 1.52e-03  min cos 0.999995  agree 0.9998
+layer 19  max|d| 1.56e-02  rel 1.59e-03  min cos 0.999995  agree 1.0000
+layer 20  max|d| 1.95e-02  rel 1.61e-03  min cos 0.999995  agree 0.9993
+layer 21  max|d| 2.34e-02  rel 1.68e-03  min cos 0.999994  agree 0.9998
+layer 22  max|d| 2.34e-02  rel 1.73e-03  min cos 0.999994  agree 1.0000
+layer 23  max|d| 3.12e-02  rel 1.78e-03  min cos 0.999994  agree 1.0000
+layer 24  max|d| 3.12e-02  rel 1.81e-03  min cos 0.999992  agree 0.9995
+layer 25  max|d| 4.69e-02  rel 1.88e-03  min cos 0.999992  agree 0.9995
+layer 26  max|d| 4.69e-02  rel 1.91e-03  min cos 0.999993  agree 0.9998
+layer 27  max|d| 3.91e-02  rel 1.95e-03  min cos 0.999993  agree 1.0000
+layer 28  max|d| 6.25e-02  rel 1.73e-03  min cos 0.999992  agree 1.0000
+
+rel_err max over layers 1.95e-03 (fp16 roundoff 4.9e-04); min cos 0.999992
+prediction agreement TL vs HF: min over layers 0.9993; draw-vs-draw floor: max over layers 0.9459
+|acc_tl - acc_hf| max over layers 0.0007; 29 flipped predictions of 126440  -> /Users/amanshastry/Desktop/Python/linear_probe/results/sst2-val_parity_tl-vs-hf_Llama-3B.json
